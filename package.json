@@ -1,0 +1,21 @@
+{
+  "name": "cipo-de-rede",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cipó de Rede: jogo de plataforma do técnico de T.I. que usa cabo de rede como cipó.",
+  "scripts": {
+    "serve": "npx --yes http-server www -p 8080 -c-1",
+    "android:prepare": "npx cap add android && npx capacitor-assets generate --android && npx cap sync android",
+    "android:build": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/status-bar": "^9.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.1"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "appId": "br.com.cipoderede.jogo",
+  "appName": "Cipó de Rede",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#0f1729"
+  },
+  "plugins": {
+    "StatusBar": { "overlaysWebView": true, "style": "DARK", "backgroundColor": "#00000000" }
+  }
+}
